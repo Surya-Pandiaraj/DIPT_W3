@@ -5,7 +5,7 @@
 
 ##  Aim:
 
-To implement a basic lane detection pipeline using OpenCV by completing missing code segments at specified locations.
+To implement canny edge detection using OpenCV by completing missing code segments at specified locations.
 
 ---
 
